@@ -2,29 +2,29 @@
   <img src="assets/dornwacht-banner.png" alt="Dornwacht" width="100%">
 </h1>
 
-Im Rahmen eines Agentic-Coding-Seminars sollten wir eigentlich ein bestehendes Tower-Defense-Spiel mit DeepSeek verändern. Ich wollte einfach mal gucken, was GPT-6.3 Astra aus dieser Aufgabe macht. Dabei ist **Dornwacht** entstanden.
+In an agentic coding workshop, we were supposed to use DeepSeek to modify an existing tower defense game. I was curious to see what GPT-6.3 Astra would do with the same assignment. That's how **Dornwacht** came about.
 
-Bevor das Spiel bei mir nur rumliegt, dachte ich mir, ich veröffentliche es einfach. Vielleicht kann ja jemand etwas damit anfangen.
+I figured I'd put it on GitHub before it started gathering dust on my hard drive. Maybe someone will find it useful.
 
-Die Rust-Version ist **vibecoded**. Auf sechs Karten stehen Pfeiltürme, Kanonen, Frost- und Blitztürme zur Wahl. Einmal pro Welle lässt sich mit der Maus die Flugbahn eines Eisdrachen zeichnen.
+I **vibecoded** this Rust version. Across six maps, players defend their castles with arrow towers, cannons, frost towers and lightning towers. Once per wave, they can draw an ice dragon's flight path with the mouse.
 
 <p align="center">
-  <a href="assets/waldpass.png"><img src="assets/waldpass.png" width="49%" alt="Waldpass – der Eisdrache friert Gegner vor der ersten Kurve ein"></a>
-  <a href="assets/glutgrat.png"><img src="assets/glutgrat.png" width="49%" alt="Glutgrat – die letzte Welle mit Golems zwischen den Lavaströmen"></a>
+  <a href="assets/waldpass.png"><img src="assets/waldpass.png" width="49%" alt="Waldpass – the ice dragon freezes enemies just before the first bend"></a>
+  <a href="assets/glutgrat.png"><img src="assets/glutgrat.png" width="49%" alt="Glutgrat – golems march between lava flows in the final wave"></a>
 </p>
 
-## Spielen
+## Play
 
-Nach der Installation von [Rust und Cargo](https://rustup.rs/) reicht im Projektordner ein Befehl.
+With [Rust and Cargo](https://rustup.rs/) installed, run the following command from the project directory.
 
 ```sh
 cargo run --release --locked
 ```
 
 <details>
-<summary>Voraussetzungen für macOS und Ubuntu</summary>
+<summary>Requirements for macOS and Ubuntu</summary>
 
-Unter macOS werden die Command Line Tools für Xcode benötigt. Für Ubuntu empfiehlt Macroquad diese Pakete.
+macOS requires the Command Line Tools for Xcode. On Ubuntu, Macroquad recommends the following packages.
 
 ```sh
 sudo apt install pkg-config libx11-dev libxi-dev libgl1-mesa-dev libasound2-dev
@@ -32,23 +32,24 @@ sudo apt install pkg-config libx11-dev libxi-dev libgl1-mesa-dev libasound2-dev
 
 </details>
 
-Am **Waldpass** reichen die 156 Gold für drei Pfeiltürme. An der ersten Kurve decken sie gleich zwei Wegabschnitte ab.
+**The game is in German.** Select **Spielen** (Play) to start on **Waldpass**. The starting budget of 156 gold buys three arrow towers. Placing them near the first bend lets them cover both stretches of road.
 
-| Aktion | Steuerung |
+| Action | Controls |
 | --- | --- |
-| Turm bauen | <kbd>1</kbd> bis <kbd>4</kbd> wählen, dann auf ein freies Feld klicken |
-| Turm ändern | Turm anklicken, dann mit <kbd>U</kbd> ausbauen, das Ziel wechseln oder verkaufen |
-| Welle starten oder pausieren | <kbd>Leertaste</kbd> · <kbd>Tab</kbd> wechselt das Tempo |
-| Meteor und Eisdrache | <kbd>Q</kbd> und klicken · <kbd>E</kbd> und Flugbahn ziehen |
-| Karte wechseln oder neu starten | <kbd>L</kbd> für die Kartenwahl · <kbd>R</kbd> für einen Neustart |
-| Vollbild, Musik und Effekte | <kbd>F</kbd> · <kbd>N</kbd> · <kbd>M</kbd> |
+| Build a tower | Press <kbd>1</kbd>–<kbd>4</kbd> to choose a tower, then click an empty tile |
+| Manage a tower | Click a tower to change its targeting mode, sell it or upgrade it with <kbd>U</kbd> |
+| Start or pause a wave | <kbd>Space</kbd> · <kbd>Tab</kbd> changes game speed |
+| Cast a meteor | Press <kbd>Q</kbd>, then click the target |
+| Summon the ice dragon | Press <kbd>E</kbd>, then drag to draw its flight path |
+| Switch maps or restart | <kbd>L</kbd> opens the map selection · <kbd>R</kbd> restarts the current map |
+| Toggle fullscreen, music or sound effects | <kbd>F</kbd> · <kbd>N</kbd> · <kbd>M</kbd> |
 
-Sterne und Toneinstellungen bleiben lokal gespeichert. Laufende Partien enden beim Schließen des Spiels.
+Stars and audio settings are saved locally. Closing the game ends the current run.
 
-## Code und Ideen
+## Code and ideas
 
-Die Pixelgrafik entsteht [direkt in Rust](src/art.rs) mit [Macroquad](https://macroquad.rs/). Alle Karten, Gegner und Türme stehen in [campaign.json](config/campaign.json). Die [Spielsimulation](src/game.rs) läuft mit 60 Schritten pro Sekunde. Das [Experiment mit drei Türmen](VERIFY.md#ein-experiment-mit-drei-türmen) zeigt, wie ein einzelner Wert die erste Welle verändert.
+The game draws its pixel art [directly in Rust](src/art.rs) with [Macroquad](https://macroquad.rs/). All six maps, enemies and towers are defined in [campaign.json](config/campaign.json). The [simulation](src/game.rs) runs at 60 ticks per second. The [three-tower experiment](VERIFY.md#ein-experiment-mit-drei-türmen) shows how changing a single value affects the first wave.
 
-Build und Tests liefen bisher auf macOS mit Apple Silicon. [Fehler und Ideen](https://github.com/emilkup/Dornwacht/issues) sind willkommen, am besten mit Karte und Welle.
+So far, builds and tests have only run on macOS with Apple Silicon. [Bug reports and ideas](https://github.com/emilkup/Dornwacht/issues) are welcome. For gameplay issues, please include the map and wave number.
 
-[Build und Tests](VERIFY.md) · [MIT-Lizenz](LICENSE) · [Quellen und Drittlizenzen](SOURCES.md)
+[Build and test notes (German)](VERIFY.md) · [MIT license](LICENSE) · [Credits and third-party licenses (German)](SOURCES.md)
