@@ -8,7 +8,7 @@ Für die Vergleichsläufe wurden macOS 27.3 auf Apple Silicon, das macOS-SDK 27.
 - Beide Offline-Builds griffen auf den vorhandenen Cargo-Cache zurück. Die ausführbaren Dateien waren bytegleich. SHA-256 `847ce2fb2861a3c5143184304976a49f0314ff5d12bf2cc82328e79139b1914d`.
 - Die App bestand die Prüfung von Signatur und Info.plist. Lizenzdateien im Paket und beide eingebetteten Schriften wurden kontrolliert. Beim Start mit temporärem Benutzerordner und deaktivierter Musik und Effekten erschien ein Fenster. Der Prozess blieb bis zum Beenden durch den Test aktiv.
 - Die Dateiliste, relative Markdown-Links und typische Muster für Schlüssel und persönliche Pfade wurden geprüft. Es gab dabei keine Treffer für private Pfade oder Zugangsdaten. Das ist keine Garantie für die Abwesenheit sämtlicher sensibler Inhalte.
-- Das README-Experiment ergab mit zehnfacher Gesundheit 8 statt 15 Leben nach der ersten Welle. Nach dem Zurücksetzen bestand der Test wieder.
+- Das Experiment mit drei Türmen ergab mit zehnfacher Gesundheit 8 statt 15 Leben nach der ersten Welle. Nach dem Zurücksetzen bestand der Test wieder.
 
 Offen bleiben eine manuelle Spielrunde, ein Hörtest und andere Betriebssysteme. Auch ein Erstbuild ohne gefüllten Paketcache war nicht Teil des Vergleichs.
 
@@ -46,6 +46,27 @@ cargo fetch --locked --target aarch64-apple-darwin
 ```
 
 Der Bytevergleich gilt für die beiden ausführbaren Programme vor dem Verpacken. Er sagt nichts über signierte Pakete oder andere Betriebssysteme aus.
+
+## Ein Experiment mit drei Türmen
+
+Wie viel hält die Burg aus, wenn die Gegner zehnmal so viele Lebenspunkte haben?
+
+Im [ersten Balancetest](src/game/balance.rs) stehen drei Pfeiltürme bei `(2, 1)`, `(3, 1)` und `(3, 3)`. Die Koordinaten beginnen links oben bei null. Nach dem Start kommen keine weiteren Türme dazu.
+
+```sh
+cargo test --locked the_opening_is_forgiving
+```
+
+Für den zweiten Durchlauf den Waldpass in [campaign.json](config/campaign.json) öffnen. In der ersten Welle den Wert `health` von `1.0` auf `10.0` setzen und den Test erneut starten. Cargo bindet die Spieldaten beim Kompilieren neu ein.
+
+<details>
+<summary>Ergebnis nach der ersten Welle</summary>
+
+Mit den ursprünglichen Werten behält die Burg **alle 15 Leben**. Bei zehnfachen Lebenspunkten der Gegner bleiben ihr **8 Leben**. Der Test schlägt fehl, weil er eine unbeschädigte Burg erwartet.
+
+</details>
+
+Nach dem Experiment den Wert für `health` wieder auf `1.0` setzen.
 
 ## Vor einer Freigabe im Fenster ausprobieren
 
