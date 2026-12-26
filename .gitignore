@@ -1,0 +1,33 @@
+# Cargo.lock gehört zur Anwendung und bleibt versioniert.
+/target/
+/dist/
+*.app/
+*.dmg
+*.pkg
+*.dSYM/
+*.profraw
+*.log
+
+# Lokale Einstellungen, Spielstände und Exporte
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
+stars.json
+audio.json
+/poses.png
+
+# Lokale Konfiguration und Zugangsdaten
+.env
+.env.*
+!.env.example
+.cargo/credentials*
+.opencode/
+opencode.json*
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision

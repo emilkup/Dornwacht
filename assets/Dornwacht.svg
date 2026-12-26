@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Dornwacht – am Abendtor</title>
+  <defs>
+    <path id="tile" d="M56 0H144C185 0 200 15 200 56V144C200 185 185 200 144 200H56C15 200 0 185 0 144V56C0 15 15 0 56 0Z"/>
+    <clipPath id="frame"><use xlink:href="#tile"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#161330"/><stop offset=".165" stop-color="#583264"/>
+      <stop offset=".335" stop-color="#d44657"/><stop offset=".52" stop-color="#ff9139"/>
+      <stop offset=".72" stop-color="#ffcd52"/><stop offset="1" stop-color="#ff7540"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#fff3a0"/><stop offset=".6" stop-color="#ffce55"/>
+      <stop offset=".74" stop-color="#ffa040" stop-opacity=".85"/><stop offset="1" stop-color="#ff6126" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffffde"/><stop offset=".42" stop-color="#fff39a"/>
+      <stop offset=".8" stop-color="#ffbf35"/><stop offset="1" stop-color="#ff9021"/>
+    </linearGradient>
+    <linearGradient id="keep" x2=".28" y2="1">
+      <stop stop-color="#19122c"/><stop offset=".62" stop-color="#302044"/><stop offset="1" stop-color="#100e25"/>
+    </linearGradient>
+    <linearGradient id="roof" x2="1" y2=".19">
+      <stop stop-color="#cc4551"/><stop offset=".15" stop-color="#733053"/><stop offset=".47" stop-color="#34204c"/><stop offset=".5" stop-color="#1b1636"/><stop offset="1" stop-color="#100e22"/>
+    </linearGradient>
+    <linearGradient id="silk" x2="1" y2=".15">
+      <stop stop-color="#fc4128"/><stop offset=".42" stop-color="#ff7c32"/><stop offset=".47" stop-color="#d41640"/><stop offset=".8" stop-color="#fa3346"/><stop offset="1" stop-color="#ff843c"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#fffeda"/><stop offset=".55" stop-color="#ffe668"/><stop offset="1" stop-color="#ff6d13"/>
+    </linearGradient>
+    <radialGradient id="fire">
+      <stop stop-color="#ffbf27"/><stop offset=".38" stop-color="#ff4f0e" stop-opacity=".55"/><stop offset="1" stop-color="#f01c0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".24" y2="1">
+      <stop stop-color="#fff7d1" stop-opacity=".48"/><stop offset=".17" stop-color="#b88eff" stop-opacity=".16"/>
+      <stop offset=".6" stop-color="#fd996d" stop-opacity=".8"/><stop offset="1" stop-color="#5a436c" stop-opacity=".3"/>
+    </linearGradient>
+    <path id="spark" d="M0-5Q.5-.55 3.6 0Q.5.45 0 5Q-.5.45-3.6 0Q-.5-.55 0-5Z"/>
+    <path id="fir" d="M0 0L-5 17L-2 16L-9 29L-5 28L-13 42L-8 40L-18 55L-12 53L-21 69H21L12 53L18 55L8 40L13 42L5 28L9 29L2 16L5 17Z"/>
+    <g id="window">
+      <ellipse rx="7" ry="11" fill="url(#fire)"/>
+      <path d="M-1.6 5V-2Q-1.6-4 0-5Q1.6-4 1.6-2V5Z" fill="url(#light)"/>
+    </g>
+    <g id="wing">
+      <path fill="#fff19e" d="M-17 163L-15 110L-19 104V96H17V164Z"/>
+      <path fill="url(#keep)" d="M-15.5 165V110L-18 104V96H17V164Z"/>
+      <path fill="#74314a" d="M-15.5 109L-8 113V155L-15.5 163Z"/>
+      <path fill="#f36433" d="M-15.5 109L-14 112L-15.5 157Z"/>
+      <path fill="#140f28" d="M-18 103L0 108L18 103L16 110L0 114L-16 110Z"/>
+      <path fill="#ba4656" d="M-18 103L0 108L-16 107Z"/>
+      <path fill="#15112c" d="M-21 97Q-7 82 0 52Q6 83 21 97L21 99L0 105L-21 99Z"/>
+      <path fill="url(#roof)" d="M-21 96Q-6 79 0 53Q7 82 21 96L0 101Z"/>
+      <path fill="#ffc352" d="M-21 96Q-7 79 0 52Q-4 78-18 95L-6 98Z"/>
+      <path fill="#331733" d="M-.8 56V48H.8V56Z"/>
+      <circle cy="48" r="1.5" fill="#ffef93"/>
+      <use xlink:href="#window" x="-4" y="123"/>
+      <use xlink:href="#window" x="5" y="123"/>
+    </g>
+  </defs>
+
+  <g transform="translate(25 25) scale(1.03)">
+    <use xlink:href="#tile" y="3" fill="#120920" opacity=".14"/>
+    <use xlink:href="#tile" y="1.6" fill="#120920" opacity=".24"/>
+    <g clip-path="url(#frame)">
+      <path fill="url(#sky)" d="M0 0H200V200H0Z"/>
+      <circle cx="100" cy="104" r="106" fill="url(#haze)"/>
+      <g fill="#ffe1ab">
+        <use xlink:href="#spark" x="39" y="34"/>
+        <use xlink:href="#spark" x="154" y="45"/>
+        <use xlink:href="#spark" x="71" y="16" opacity=".68"/>
+        <circle cx="24" cy="49" r=".8"/><circle cx="87" cy="32" r=".88"/>
+        <circle cx="168" cy="23" r=".8"/><circle cx="175" cy="53" r=".85"/>
+        <circle cx="58" cy="27" r=".65"/><circle cx="18" cy="29" r=".55"/>
+      </g>
+      <circle cx="100" cy="105" r="68" fill="url(#sun)"/>
+      <path fill="#ff9651" d="M0 66L19 65L21 62H33L39 66H54L34 68H0ZM135 79L154 76H166L173 71H200V79Z"/>
+      <path fill="#fff090" d="M15 72L43 71L49 72ZM154 82H190L177 83Z"/>
+      <path fill="#fd6538" d="M0 90L38 89L56 92H0ZM154 98L200 94V98Z"/>
+      <path fill="#aa3750" d="M0 95L17 111L30 105L46 120L61 113L103 134L156 100L169 105L187 88L200 97V200H0Z"/>
+      <path fill="#652345" d="M0 109L22 127L31 123L44 138L73 143L131 142L156 126L166 130L193 105L200 111V200H0Z"/>
+      <g fill="#421f42">
+        <use xlink:href="#fir" transform="translate(19 108) scale(.66)"/>
+        <use xlink:href="#fir" transform="translate(33 117) scale(.51)"/>
+        <use xlink:href="#fir" transform="translate(165 113) scale(.6)"/>
+        <use xlink:href="#fir" transform="translate(182 101) scale(.9)"/>
+      </g>
+
+      <!-- The flame pennant and the central watchtower. -->
+      <path fill="#1a102f" d="M98.6 53V13H101.4V53Z"/>
+      <circle fill="#ffcf54" cx="100" cy="12.5" r="2.1"/>
+      <path fill="#941738" d="M101 18C121 5 126 27 151 15L140 26L149 31C126 39 117 21 101 36Z"/>
+      <path fill="url(#silk)" d="M101 17C121 4 126 26 151 15L137 25L147 29C127 36 117 20 101 33Z"/>
+      <path fill="#ffad45" d="M101 17C121 4 126 26 151 15C126 28 120 8 101 20Z"/>
+      <path fill="url(#keep)" d="M75 77H125V155H75Z"/>
+      <path fill="#683150" d="M76 85L85 85V137H76Z"/>
+      <path fill="#ff8837" d="M75 83H77V123H75Z"/>
+      <path fill="#131128" d="M99 31Q92 61 68 78L68 83L74 85V91L100 97L126 91V85L132 83V78Q109 61 101 31Z"/>
+      <path fill="url(#roof)" d="M100 30Q92 61 68 78L100 84L132 78Q108 61 100 30Z"/>
+      <path fill="#ffb331" d="M100 30Q92 61 68 78L89 82L74 77Q94 59 100 30Z"/>
+      <path fill="#b6465c" d="M74 85L100 90L75 88Z"/>
+      <path fill="#1b142c" d="M92 82L100 73L108 82L100 91Z"/>
+      <path fill="#f79d23" d="M96 82L100 77L104 82L100 87Z"/>
+      <path fill="#fff8b6" d="M98 82L100 78L102 82L100 85Z"/>
+      <use xlink:href="#window" x="90" y="103"/>
+      <use xlink:href="#window" transform="translate(100 103) scale(1.28)"/>
+      <use xlink:href="#window" x="110" y="103"/>
+      <use xlink:href="#wing" x="53"/>
+      <use xlink:href="#wing" transform="translate(147 0) scale(-1 1)"/>
+
+      <!-- Crenellations, warm gate and the last bend of the road. -->
+      <path fill="#120f27" d="M34 166V133H44V140H55V133H66V140H75V123H85V129H94V123H106V129H115V123H125V140H134V133H145V140H156V133H166V175H34Z"/>
+      <path fill="#512545" d="M75 127H85V132H94V126H106V132H115V127H125V135H75Z"/>
+      <path fill="#52203b" d="M78 159V151Q78 135 100 132Q122 135 122 151V159Z"/>
+      <circle cx="100" cy="155" r="27" fill="url(#fire)"/>
+      <path fill="#ff7531" d="M85 163V151Q85 140 100 134Q115 140 115 151V163Z"/>
+      <path fill="url(#light)" d="M88 163V151Q88 142 100 136Q112 142 112 151V163Z"/>
+      <path fill="#160f29" d="M0 146L45 151L80 159H120L162 154L200 146V200H0Z"/>
+      <path fill="#371635" d="M0 166L87 175L51 187L47 200H0ZM200 166L158 173L111 188L101 200H200Z"/>
+      <g fill="#0d0e24">
+        <use xlink:href="#fir" transform="translate(5 87) scale(1.7)"/>
+        <use xlink:href="#fir" transform="translate(32 123) scale(1.2)"/>
+        <use xlink:href="#fir" transform="translate(53 147) scale(.78)"/>
+        <use xlink:href="#fir" transform="translate(194 90) scale(1.64)"/>
+        <use xlink:href="#fir" transform="translate(170 120) scale(1.2)"/>
+        <use xlink:href="#fir" transform="translate(149 146) scale(.85)"/>
+        <path d="M0 153L77 176L31 187L56 200H0ZM200 150L150 171L110 197L148 200H200Z"/>
+      </g>
+      <path fill="#ff8035" d="M88 159H112C67 166 144 168 134 178C125 186 78 190 104 202H47C30 189 101 182 109 177C122 171 51 169 88 159Z"/>
+      <path fill="#ffd364" d="M90 159H110C69 166 139 169 128 177C111 187 67 187 88 202H68C50 188 104 184 114 177C124 170 63 169 90 159Z"/>
+      <path fill="#fff6ad" d="M93 159H106C76 165 101 168 116 171C98 168 72 166 93 159Z"/>
+      <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

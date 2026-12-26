@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32">
+  <title>Dornwacht – kleine Symbolgrößen</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#321b50"/><stop offset=".35" stop-color="#ff6631"/>
+      <stop offset=".6" stop-color="#ffbd36"/><stop offset="1" stop-color="#531634"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="2" y="2" width="28" height="28" rx="6.8"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0H32V32H0Z" fill="url(#sky)"/>
+    <circle cx="16" cy="16.5" r="10.7" fill="#fff69c"/>
+    <path d="M2 14L10 20H22L30 14V30H2Z" fill="#97234d"/>
+    <path d="M16 4Q18 2 24 4L22 5L24 6Q19 5 16 7Z" fill="#ff4d24"/>
+    <path d="M2 15L5 20L6 19V16H5L9 9L12 15V14L11 13L15.5 6V3.5H16.5V6L21 13L20 14V16L23 9L27 16H26V19L27 20L30 15V30H2Z" fill="#14102b"/>
+    <path d="M11 13L15.5 6L14 12L17 14ZM5 16L9 9L7.5 15L10 16.5Z" fill="#713151"/>
+    <path d="M14 15H15V18H14ZM17 15H18V18H17ZM8 17H10V19H8ZM22 17H24V19H22Z" fill="#ffaf35"/>
+    <path d="M14 23V22Q14 20 16 19Q18 20 18 22V23C12 24 25 24 21 27Q16 29 17 31H9C8 28 17 27 17 26C17 25 10 25 14 23Z" fill="#ff9a27"/>
+    <path d="M14 23V22Q14 20 16 19Q18 20 18 22V23Z" fill="#fff797"/>
+  </g>
+</svg>

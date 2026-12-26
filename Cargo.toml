@@ -1,0 +1,18 @@
+[package]
+name = "dornwacht"
+version = "1.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+description = "Tower Defense in Rust mit sechs Karten, einem Meteor und einem Eisdrachen"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+strip = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc-rs = "0.2.8"
